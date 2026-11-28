@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-28T10:33:22.525Z",
-  "count": 1,
+  "generated_at": "2026-11-28T10:58:21.691Z",
+  "count": 2,
   "packages": [
     {
       "uid": "tester123.test-5",
@@ -15,6 +15,19 @@
       "path": "skills/t/tester123/test-5/skill.json",
       "verified": false,
       "last_verified_at": "2026-11-28T10:33:22.525Z"
+    },
+    {
+      "uid": "tester123.microtools-mcp-2",
+      "label": "tester123.microtools-mcp-2",
+      "owner": "tester123",
+      "name": "microtools-mcp-2",
+      "kind": "local",
+      "title": "microtools-mcp",
+      "description": "The stdio MCP server has eight tools for JSON, URLs, Base64, text hashes, and timestamps. It doesn’t access files or call external services. It uses the official server package’s stdio setup",
+      "version": "1.0.0",
+      "path": "local/t/tester123/microtools-mcp-2/local-mcp.json",
+      "verified": false,
+      "last_verified_at": "2026-11-28T10:58:21.691Z"
     }
   ]
 }
