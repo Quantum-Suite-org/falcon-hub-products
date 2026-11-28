@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "generated_at": "2026-11-28T10:33:22.525Z",
+  "count": 1,
+  "packages": [
+    {
+      "uid": "tester123.test-5",
+      "label": "tester123.test-5",
+      "owner": "tester123",
+      "name": "test-5",
+      "kind": "skill",
+      "title": "test",
+      "description": "test",
+      "version": "1.0.0",
+      "path": "skills/t/tester123/test-5/skill.json",
+      "verified": false,
+      "last_verified_at": "2026-11-28T10:33:22.525Z"
+    }
+  ]
+}
